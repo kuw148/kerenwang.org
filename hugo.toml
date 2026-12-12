@@ -57,13 +57,7 @@ buildExpired = false
     disableFingerprinting = true
     favicon = "/favicon.ico"
 
-# Top navigation menu
-[[menu.main]]
-  identifier = "about"
-  name = "About"
-  url = "/about/"
-  weight = 10
-
+# Top navigation menu (the site name at top left already links home)
 [[menu.main]]
   identifier = "cv"
   name = "CV"
@@ -84,7 +78,7 @@ buildExpired = false
 
 [[menu.main]]
   identifier = "public-scholarship"
-  name = "Public Scholarship"
+  name = "Public Scholarship - AskHistorians Archive"
   url = "/public-scholarship/askhistorians/"
   weight = 45
 

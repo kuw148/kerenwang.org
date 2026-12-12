@@ -4,9 +4,9 @@
        then every other answer as a condensed, filterable list. */ -}}
 
 <header class="page-header ah-header">
-  {{- partial "breadcrumbs.html" . }}
+  {{- partial "ah_breadcrumbs.html" . }}
   <h1>{{ .Title }}</h1>
-  {{- with .Description }}<div class="post-description">{{ . }}</div>{{ end }}
+  {{- with .Params.subtitle | default .Description }}<div class="post-description">{{ . | markdownify }}</div>{{ end }}
 </header>
 
 {{- partial "ah_copyright.html" (dict "single" false) }}

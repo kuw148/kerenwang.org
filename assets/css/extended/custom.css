@@ -89,10 +89,30 @@ code, pre, kbd, samp {
     padding-right: 20px;
 }
 
-.nav, .header {
+.nav, .header-nav {
     max-width: var(--main-width) !important;
     margin-left: auto;
     margin-right: auto;
+}
+
+/* Top menu bar: full width, ruled off from the page, and kept in view
+   while scrolling (most pages are long-form posts). The background is
+   inherited from body so it matches both list and single pages in
+   light and dark mode. */
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: inherit;
+    border-bottom: 1px solid var(--tertiary);
+}
+
+/* On narrow screens the logo and menu sit on two rows; keep them compact
+   so the fixed header does not take over the screen. */
+@media (max-width: 768px) {
+    .header-nav {
+        line-height: 44px;
+    }
 }
 
 .post-content {
@@ -272,6 +292,13 @@ code, pre, kbd, samp {
 html {
     scroll-behavior: smooth;
     scroll-padding-top: 80px;
+}
+
+/* Anchor jumps must clear the two-row sticky header on narrow screens. */
+@media (max-width: 768px) {
+    html {
+        scroll-padding-top: 110px;
+    }
 }
 
 
