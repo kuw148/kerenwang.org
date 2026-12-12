@@ -49,6 +49,7 @@ buildExpired = false
   ShowToc = true
   TocOpen = false
   comments = false
+  mainSections = ["blog", "teaching"]  # sections listed on the Archive page
 
   # Asset settings
   [params.assets]
