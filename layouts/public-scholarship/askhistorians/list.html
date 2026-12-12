@@ -9,6 +9,8 @@
   {{- with .Description }}<div class="post-description">{{ . }}</div>{{ end }}
 </header>
 
+{{- partial "ah_copyright.html" (dict "single" false) }}
+
 {{- with .Content }}
 <div class="post-content md-content ah-intro">{{ . }}</div>
 {{- end }}

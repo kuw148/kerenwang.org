@@ -406,8 +406,34 @@ html {
 .ah-count,
 .ah-provenance,
 .ah-topics,
-.ah-back {
+.ah-back,
+.ah-copyright {
     font-family: var(--font-sans);
+}
+
+.ah-copyright {
+    margin: 0 0 1.75rem;
+    padding: .7rem .95rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    font-size: .78rem;
+    line-height: 1.55;
+    color: var(--secondary);
+}
+
+.ah-copyright p {
+    margin: 0;
+}
+
+.ah-copyright strong {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.ah-copyright a {
+    color: var(--primary);
+    text-decoration: underline;
+    text-underline-offset: 2px;
 }
 
 .ah-kicker,

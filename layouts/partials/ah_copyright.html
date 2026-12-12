@@ -1,0 +1,13 @@
+{{- /* Copyright notice for the AskHistorians archive.
+       Pass (dict "page" . "single" true) on individual answers. */ -}}
+{{- $single := .single | default false }}
+<aside class="ah-copyright" aria-label="Copyright notice">
+  <p>
+    <strong>© 2020–{{ now.Year }} Keren Wang. All rights reserved.</strong>
+    {{ if $single }}This answer was{{ else }}The answers in this archive were{{ end }} first published on r/AskHistorians and {{ if $single }}is{{ else }}are{{ end }} reproduced here by {{ if $single }}its{{ else }}their{{ end }} author.
+    Non-commercial educational use with attribution is permitted for classroom and scholarly purposes.
+    No portion may be reproduced, adapted, or distributed for commercial purposes, including incorporation into AI/ML training datasets, without the author’s express written permission.
+    {{ if $single }}The question is{{ else }}Questions are{{ end }} quoted from {{ if $single }}its original asker{{ else }}their original askers{{ end }} on Reddit for context.
+    Permission requests: <a href="mailto:contact@kerenwang.org">contact@kerenwang.org</a>.
+  </p>
+</aside>

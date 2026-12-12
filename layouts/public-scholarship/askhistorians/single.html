@@ -8,6 +8,8 @@
     </div>
   </header>
 
+  {{- partial "ah_copyright.html" (dict "single" true) }}
+
   {{- partial "ah_question.html" . }}
 
   {{- if .Content }}
