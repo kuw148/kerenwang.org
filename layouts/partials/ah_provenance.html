@@ -1,0 +1,20 @@
+{{- $handle := .Params.source_handle }}
+{{- $archive := .CurrentSection }}
+<footer class="ah-provenance">
+  <p>
+    Answered on r/AskHistorians as u/{{ $handle }}
+    {{- if eq $handle "tenkendojo" }}, my original account, disabled in 2025; the Reddit copy may no longer be visible{{ end }}.
+    {{- with .Params.source_url }}
+    <a href="{{ . }}" rel="noopener" target="_blank">{{ if eq $.Params.source_link_type "comment" }}Original answer on Reddit{{ else }}Original thread on Reddit{{ end }}</a>
+    {{- else }}
+    The original Reddit link was not recorded.
+    {{- end }}
+  </p>
+  {{- with .Params.topics }}
+  <ul class="ah-topics">
+    {{- range . }}
+    <li><a href="{{ $archive.RelPermalink }}?topic={{ . | urlquery }}">{{ . }}</a></li>
+    {{- end }}
+  </ul>
+  {{- end }}
+</footer>

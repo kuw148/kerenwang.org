@@ -1,0 +1,34 @@
+{{- define "main" }}
+<article class="post-single ah-single">
+  <header class="post-header">
+    {{ partial "breadcrumbs.html" . }}
+    <h1 class="post-title">{{ .Title }}</h1>
+    <div class="post-meta">
+      {{- partial "post_meta.html" . -}}
+    </div>
+  </header>
+
+  {{- partial "ah_question.html" . }}
+
+  {{- if .Content }}
+  <div class="post-content md-content">
+    {{- partial "anchored_headings.html" .Content -}}
+  </div>
+  {{- end }}
+
+  {{- partial "ah_provenance.html" . }}
+
+  <footer class="post-footer">
+    <p class="ah-back"><a href="{{ .CurrentSection.RelPermalink }}">← All AskHistorians answers</a></p>
+    {{- $pages := .CurrentSection.RegularPages.ByWeight }}
+    <nav class="paginav">
+      {{- with $pages.Next . }}
+      <a class="prev" href="{{ .RelPermalink }}"><span class="title">« Previous</span><span>{{ .Title }}</span></a>
+      {{- end }}
+      {{- with $pages.Prev . }}
+      <a class="next" href="{{ .RelPermalink }}"><span class="title">Next »</span><span>{{ .Title }}</span></a>
+      {{- end }}
+    </nav>
+  </footer>
+</article>
+{{- end }}

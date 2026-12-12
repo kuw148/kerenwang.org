@@ -81,6 +81,12 @@ buildExpired = false
   url = "/teaching/"
   weight = 40
 
+[[menu.main]]
+  identifier = "public-scholarship"
+  name = "Public Scholarship"
+  url = "/public-scholarship/askhistorians/"
+  weight = 45
+
 # Output formats — enable RSS for blog and teaching sections
 [outputs]
   home = ["HTML", "RSS", "JSON"]

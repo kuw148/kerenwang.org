@@ -1,0 +1,5 @@
+{{- $pages := .Page.RegularPages -}}
+{{- $words := 0 -}}
+{{- range $pages }}{{ $words = add $words .WordCount }}{{ end -}}
+{{- len $pages }} answers, about {{ lang.FormatNumber 0 (mul (math.Round (div (float $words) 1000)) 1000) }} words
+{{- /* trim */ -}}

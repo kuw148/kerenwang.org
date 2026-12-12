@@ -1,0 +1,18 @@
+---
+title: "Early Chinese books and the claim that the Bible came first"
+question: "In a recent interview with Joe Rogan, Jordan Peterson claimed: \"Now, in many ways, the first book was the Bible. I mean, literally.\" To what extent (if at all) is this true?"
+slug: "early-chinese-books"
+weight: 27
+featured: false
+topics: ["Language and writing", "Early China"]
+source_handle: "tenkendojo"
+source_url: "https://www.reddit.com/r/AskHistorians/comments/sh92go/in_a_recent_interview_with_joe_rogan_jordan/"
+source_link_type: "thread"
+---
+I could chip in on the ancient Chinese examples.
+
+Let me begin with [this photo of Da Yu ding](<https://upload.wikimedia.org/wikipedia/commons/2/26/%E5%A4%A7%E7%9B%82%E9%BC%8E_Da_Yu_ding.jpg>), a typical Western Zhou era (c. 1045 BC - 771 BC) ritual bronze vessel currently in the National Museum of China collections. While this may not look like a “book” we typically think of today, the appearance can be deceiving: [here is an image of the rubbing showing the inscription inside the Da Yu ding](<https://upload.wikimedia.org/wikipedia/commons/1/17/Da_Yu_ding_inscription.jpg>). The content of the inscription is about a nobility named Yu who cast this *ding* (a type of bronze ritual vessel) to commemorate the noble’s benefactor, King Kang of Zhou by enumerating the King’s great achievements at great length. According to its inscriptions, Da Yu ding was completed in March on the twenty-third year of King Kang’s reign, or **1003 BC,** and it represents one of the oldest surviving Chinese “book” artifacts we have today.
+
+While Chinese bronze scripts originated during the late Shang period around 1300 BC, the length of inscriptions on an individual bronzeware increased dramatically around 12th century BC. The Da Yu ding example above is hardly unique or unusual. Western Zhou rulers tended to transcribe an entire book-length worth of text (as the length of a typical book contained in Chinese classical collections such as the *Shangshu*) in their bronze vessels. Note that bronze scripts were written in highly condensed grammar, with frequent use of shorthands in order to pack more information with fewer characters.
+
+[Here is arguably the](<https://upload.wikimedia.org/wikipedia/commons/4/4e/Mao_kung_Ting.JPG>) [most famous](<https://upload.wikimedia.org/wikipedia/commons/4/4e/Mao_kung_Ting.JPG>) [example of early Zhou “book” in the form of bronze scripts](<https://upload.wikimedia.org/wikipedia/commons/4/4e/Mao_kung_Ting.JPG>) – **Mao Gong ding ** – and if you zoom in this photo, you will see that the *ding*’s inside is completely covered in dense but artfully arranged texts, which presents the detailed biography of King Xuan of Zhou (828 BC - 782 BC). See also [this photo of Shi Qiang plate](<https://upload.wikimedia.org/wikipedia/commons/7/77/Shi_Qiang_pan.jpg>) made during the reign of King Gong of Zhou (962 BC - 900 BC), with its dense blocks of bronze scripts clearly visible. It describes the major achievements of the first six kings of Zhou, and is an invaluable artifact in verifying written history from Early Imperial China which served as the basis of traditional Chinese historiography. Similarly, [here is a photo of the Lai plate](<https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Lai_Pan.JPG/1280px-Lai_Pan.JPG>) made during the reign of King Xuan of Zhou (828 BC - 782 BC). Its 53.6cm diameter plate surface is completely covered in exceptionally fine bronze scripts, which records the history of the Shan noble clan for eight generations and their deeds in assisting the first twelve Kings of Zhou. The Lai plate confirmed the records of Zhou Tianzi's lineage as recorded in Sima Qian’s *Zhou Benji.*

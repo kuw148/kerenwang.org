@@ -1,0 +1,92 @@
+{{- define "main" }}
+{{- /* Landing page for the AskHistorians archive:
+       intro (from _index.md), the featured answer in full,
+       then every other answer as a condensed, filterable list. */ -}}
+
+<header class="page-header ah-header">
+  {{- partial "breadcrumbs.html" . }}
+  <h1>{{ .Title }}</h1>
+  {{- with .Description }}<div class="post-description">{{ . }}</div>{{ end }}
+</header>
+
+{{- with .Content }}
+<div class="post-content md-content ah-intro">{{ . }}</div>
+{{- end }}
+
+{{- $all := .RegularPages.ByWeight }}
+{{- $featured := where $all "Params.featured" true }}
+{{- $rest := where $all "Params.featured" "!=" true }}
+
+{{- range first 1 $featured }}
+<section class="ah-featured" aria-labelledby="ah-featured-title">
+  <p class="ah-label">Featured answer</p>
+  <h2 id="ah-featured-title" class="ah-featured-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+  {{- partial "ah_question.html" . }}
+  <div class="post-content md-content ah-featured-body">{{ .Content }}</div>
+  {{- partial "ah_provenance.html" . }}
+</section>
+{{- end }}
+
+<section class="ah-index" aria-labelledby="ah-index-title">
+  <h2 id="ah-index-title" class="ah-index-title">All answers <span class="ah-count" data-ah-count>{{ len $rest }}</span></h2>
+
+  {{- $topics := slice }}
+  {{- range $rest }}{{ range .Params.topics }}{{ $topics = $topics | append . }}{{ end }}{{ end }}
+  {{- $counts := dict }}
+  {{- range $topics }}{{ $counts = merge $counts (dict . (add (index $counts . | default 0) 1)) }}{{ end }}
+  <div class="ah-filters" role="group" aria-label="Filter by topic">
+    <button type="button" class="ah-chip is-active" data-topic="">All</button>
+    {{- range $k, $v := $counts }}
+    <button type="button" class="ah-chip" data-topic="{{ $k }}">{{ $k }} <span>{{ $v }}</span></button>
+    {{- end }}
+  </div>
+
+  <ol class="ah-list">
+    {{- range $rest }}
+    <li class="ah-item" data-topics="{{ delimit .Params.topics "|" }}">
+      <a class="ah-q" href="{{ .RelPermalink }}">{{ .Params.question | default .Title }}</a>
+      <p class="ah-meta">
+        <span class="ah-title">{{ .Title }}</span>
+        <span>{{ delimit .Params.topics " · " }}</span>
+        <span>{{ .ReadingTime }} min read</span>
+      </p>
+    </li>
+    {{- end }}
+  </ol>
+</section>
+
+<script>
+(function () {
+  var chips = document.querySelectorAll('.ah-chip');
+  var items = document.querySelectorAll('.ah-item');
+  var count = document.querySelector('[data-ah-count]');
+  function apply(topic) {
+    var shown = 0;
+    items.forEach(function (li) {
+      var ok = !topic || li.getAttribute('data-topics').split('|').indexOf(topic) !== -1;
+      li.hidden = !ok;
+      if (ok) shown++;
+    });
+    chips.forEach(function (c) { c.classList.toggle('is-active', c.getAttribute('data-topic') === topic); });
+    if (count) count.textContent = shown;
+  }
+  chips.forEach(function (c) {
+    c.addEventListener('click', function () {
+      var t = c.getAttribute('data-topic');
+      apply(t);
+      var url = new URL(window.location);
+      if (t) { url.searchParams.set('topic', t); } else { url.searchParams.delete('topic'); }
+      history.replaceState(null, '', url);
+    });
+  });
+  var initial = new URLSearchParams(window.location.search).get('topic');
+  if (initial) {
+    apply(initial);
+    window.addEventListener('load', function () {
+      var idx = document.getElementById('ah-index-title');
+      if (idx) setTimeout(function () { idx.scrollIntoView(); }, 150);
+    });
+  }
+})();
+</script>
+{{- end }}
