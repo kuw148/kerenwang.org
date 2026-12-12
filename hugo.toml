@@ -78,7 +78,7 @@ buildExpired = false
 
 [[menu.main]]
   identifier = "public-scholarship"
-  name = "Public Scholarship - AskHistorians Archive"
+  name = "AskHistorians"
   url = "/public-scholarship/askhistorians/"
   weight = 45
 

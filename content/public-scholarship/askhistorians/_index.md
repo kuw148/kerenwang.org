@@ -1,8 +1,6 @@
 ---
 title: "AskHistorians Archive"
-description: "A collection of my answers as a flaired contributor to AskHistorians, a digital humanities project where historians draw on scholarly research to answer questions posed by the public."
-# Shown under the page title; same as description, with the link.
-subtitle: "A collection of my answers as a flaired contributor to [AskHistorians](https://www.askhistorians.com), a digital humanities project where historians draw on scholarly research to answer questions posed by the public."
+description: "A collection of my answers as a flaired contributor to AskHistorians, a digital humanities project"
 breadcrumb: "Public Scholarship - AskHistorians Archive"
 aliases: ["/public-scholarship/"]
 ShowToc: false
@@ -16,4 +14,4 @@ cascade:
 
 I began answering there in May 2020, a lockdown habit that never quite wore off, and write as a [flaired contributor](https://www.reddit.com/r/AskHistorians/wiki/flairedusers) in Ancient Chinese History. The questions arrive from every conceivable direction. One reader wants to know whether the Great Wall is a mass grave, another why Chinese coins have square holes, a third suspects the American Kennel Club of embellishing its breed histories (with good reason, as it turns out). Each answer has to meet the asker wherever their historical literacy happens to stand, cite its evidence, and carry specialized scholarship, much of it in classical and modern Chinese, to a general reader without hollowing it out.
 
-Since May 2020, I’ve contributed to [AskHistorians](https://www.askhistorians.com) under the usernames u/tenkendojo and u/tenkendojo1, answering readers’ questions on subjects ranging from the ritual economies of Bronze Age China to the curious history of the Shih Tzu. This continuously updated archive brings together those public scholarship contribution.
+This continuously updated archive gathers those answers, posted first as u/tenkendojo and now as u/tenkendojo1, on subjects ranging from the ritual economies of Bronze Age China to the curious history of the Shih Tzu.
