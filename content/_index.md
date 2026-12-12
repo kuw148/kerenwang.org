@@ -30,15 +30,15 @@ Visiting Scholar, Emory University<br>
 <section style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-top:.5rem;">
 
 <article style="padding:.75rem;border-radius:8px;border:1px solid #ddd;">
-<h3 style="margin:.25rem 0;font-size:1rem;"><a href="/blog/2026/07/archival-gravity/">Archival Gravity: How Machine Memory Inherits the World Unevenly</a></h3>
-<p style="margin:.25rem 0 .5rem;font-size:.9rem;">Notes toward <em>Artificial Intelligence and Human Sacrifice</em>: archival gravity as the structural force by which unevenly preserved, digitized, and tokenized human language bends machine memory toward some lifeworlds while rendering others thin, noisy, or mute.</p>
-<a href="/blog/2026/07/archival-gravity/">Read more →</a>
+<h3 style="margin:.25rem 0;font-size:1rem;"><a href="/public-scholarship/askhistorians/">AskHistorians Archive</a></h3>
+<p style="margin:.25rem 0 .5rem;font-size:.9rem;">A collection of my answers as a flaired contributor to AskHistorians, a digital humanities project</p>
+<a href="/public-scholarship/askhistorians/">Read more →</a>
 </article>
 
 <article style="padding:.75rem;border-radius:8px;border:1px solid #ddd;">
-<h3 style="margin:.25rem 0;font-size:1rem;"><a href="/blog/2026/05/raising-the-lobster-%E5%85%BB%E9%BE%99%E8%99%BE-token-oblation-and-the-domestication-of-the-agent/">Raising the Lobster: 养龙虾, Token Oblation, and the Domestication of the Agent</a></h3>
-<p style="margin:.25rem 0 .5rem;font-size:.9rem;">On the spring 2026 OpenClaw phenomenon and the 养 metaphor as a terministic screen for agentic AI.</p>
-<a href="/blog/2026/05/raising-the-lobster-%E5%85%BB%E9%BE%99%E8%99%BE-token-oblation-and-the-domestication-of-the-agent/">Read more →</a>
+<h3 style="margin:.25rem 0;font-size:1rem;"><a href="/blog/2026/07/archival-gravity/">Archival Gravity: How Machine Memory Inherits the World Unevenly</a></h3>
+<p style="margin:.25rem 0 .5rem;font-size:.9rem;">Notes toward <em>Artificial Intelligence and Human Sacrifice</em>: archival gravity as the structural force by which unevenly preserved, digitized, and tokenized human language bends machine memory toward some lifeworlds while rendering others thin, noisy, or mute.</p>
+<a href="/blog/2026/07/archival-gravity/">Read more →</a>
 </article>
 
 <article style="padding:.75rem;border-radius:8px;border:1px solid #ddd;">
